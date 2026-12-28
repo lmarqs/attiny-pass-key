@@ -2,7 +2,7 @@
 _.file = ".env"
 
 [tools]
-"github:lmarqs/the-cook" = "15.1.0"
+"github:lmarqs/the-cook" = "16.0.0"
 
 [tools."http:arduino-cli"]
 version = "1.5.1"
